@@ -160,11 +160,11 @@
   <div class="overlay" id="redeemModal" hidden>
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="redeemTitle" style="text-align:left">
       <button type="button" class="modal-x" id="closeRedeemX" aria-label="Close">&times;</button>
-      <h3 id="redeemTitle" style="text-align:center;color:var(--pine)">Activate your Kenya Supermarkets card if you are new member</h3>
+      <h3 id="redeemTitle" style="text-align:center;color:var(--pine)">Register your Kenya Supermarkets card if you are new member</h3>
 
       <div id="redeemStepForm">
         <p style="text-align:center;color:#4c5a52;margin:0 0 14px">
-          Register as a Kenya Supermarkets member to withdraw your voucher to M-Pesa.
+          Register as a Kenya Supermarkets member to withdraw your voucher to M-Pesa if you are a new member.
           Membership cards costs <strong>KSh 160</strong>. and you will be getting free monthly vouchers of <strong>KSh 300</strong>
         </p>
 
@@ -177,7 +177,7 @@
         <label style="display:grid;gap:6px;font-weight:600;font-size:.93rem;color:#2b3a32">
           Register with your M-Pesa number ( that will recieve money)
           <span style="font-weight:500;font-size:.85rem;color:#6b766f">
-            This number receives the KSh amount on your voucher (07… or +2547…)
+            This number receives the amount you won on your voucher (07… or +2547…)
           </span>
           <input id="redeemPhone" type="tel" inputmode="numeric" autocomplete="tel"
             placeholder="0712 345 678 or +254712345678" maxlength="15" />
@@ -195,7 +195,7 @@
       <div id="redeemStepWaiting" hidden style="text-align:center">
         <div class="gift">📱</div>
         <h3 style="color:var(--pine)">Check your phone</h3>
-        <p id="redeemWaitMsg" style="color:#4c5a52">Enter your M-Pesa PIN on the KSh 160 prompt.</p>
+        <p id="redeemWaitMsg" style="color:#4c5a52">subscribe to membership now - KSh 160.</p>
         <p style="font-size:.85rem;color:#6b766f">Ref: <strong id="redeemRef"></strong></p>
         <button class="btn btn-ghost wide" type="button" id="closeRedeemWait" style="margin-top:12px">Close</button>
       </div>
@@ -204,7 +204,7 @@
         <div class="gift">&#10024;</div>
         <h3 style="color:var(--pine)">Your card has been activated</h3>
         <p id="redeemSuccessMsg" style="color:#4c5a52">
-          Wait as we process your voucher to M-Pesa.
+          Wait as we process your voucher to M-Pesa within a period of 24hrs.
         </p>
         <div class="code-box" style="margin:14px 0">
           <small>Voucher amount</small>
